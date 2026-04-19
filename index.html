@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zapravka Go | Farhod Baltayev</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Unbounded:wght@400;700;900&family=Plus+Jakarta+Sans:wght@500;800&display=swap');
+        
+        :root { --primary: #FF4D00; --dark: #080808; }
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background: var(--dark); color: white; scroll-behavior: smooth; overflow-x: hidden; }
+        h1, h2, h3, .font-unbound { font-family: 'Unbounded', cursive; }
+
+        .text-hero { font-size: 4.2rem; line-height: 1.1; }
+        .text-sub-hero { font-size: 1.8rem; line-height: 1.4; color: #a1a1a1; }
+        .text-3x { font-size: 2.2rem; line-height: 1.3; font-weight: 700; }
+        
+        .glass-card {
+            background: rgba(255, 255, 255, 0.02);
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            padding: 3rem;
+            border-radius: 40px;
+            transition: 0.4s;
+        }
+        .glass-card:hover { border-color: var(--primary); transform: translateY(-5px); background: rgba(255, 77, 0, 0.03); }
+        
+        .video-box {
+            position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;
+            border-radius: 40px; border: 2px solid rgba(255, 77, 0, 0.3);
+            box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+        }
+        .video-box iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
+
+        .feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; }
+        .accent-border { border-left: 6px solid var(--primary); padding-left: 2rem; }
+    </style>
+</head>
+<body>
+
+    <nav class="p-8 flex justify-between items-center max-w-7xl mx-auto sticky top-0 z-[100] backdrop-blur-md">
+        <div class="font-unbound text-3xl font-black italic tracking-tighter">ZAPRAVKA <span class="text-[#FF4D00]">GO</span></div>
+        <a href="demo.html" class="bg-[#FF4D00] px-10 py-4 rounded-full font-black text-xs tracking-widest uppercase hover:bg-white hover:text-black transition duration-300 shadow-lg shadow-orange-500/20">DEMONI SINASH</a>
+    </nav>
+
+    <header class="py-20 px-6 text-center max-w-6xl mx-auto">
+        <h1 class="text-hero font-black mb-10 uppercase tracking-tighter">
+            Tirbandlikda <br><span class="text-[#FF4D00] italic">Yo'qolgan</span> Vaqt
+        </h1>
+        <p class="text-sub-hero max-w-4xl mx-auto mb-16 leading-relaxed">
+            O'zbekistonda haydovchilar yiliga <span class="text-white font-bold underline decoration-[#FF4D00]">120 soat</span> vaqtini zapravka navbatlarida isrof qiladi. Biz bu vaqtni texnologiya yordamida tejaymiz.
+        </p>
+        
+        <div class="video-box mx-auto max-w-5xl mb-20">
+            <iframe src="https://www.youtube.com/embed/7lLess2KT7g" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+    </header>
+
+    <section class="py-24 px-6 max-w-7xl mx-auto">
+        <h2 class="text-4xl font-unbound font-black mb-16 text-center uppercase tracking-widest">Muammo va <span class="text-[#FF4D00]">Yechim</span></h2>
+        
+        <div class="space-y-10">
+            <div class="glass-card accent-border">
+                <p class="text-orange-500 font-black mb-2 uppercase tracking-widest text-sm">Innovatsion To'lov</p>
+                <h3 class="text-3x mb-4">Navbatda besamar vaqt yo'qotish</h3>
+
+<p class="text-xl opacity-70 leading-relaxed italic">
+                    <strong class="text-white">Yechim:</strong> QR-kodni skanerlash orqali to'lov <span class="text-[#FF4D00] font-bold">2 soniya</span> ichida amalga oshadi. Bu orqali sun'iy tirbandliklar butunlay yo'qoladi va insonlarning qimmatli vaqti sezilarli darajada tejaladi.
+                </p>
+            </div>
+
+            <div class="glass-card accent-border" style="border-left-color: #3b82f6;">
+                <p class="text-blue-500 font-black mb-2 uppercase tracking-widest text-sm">Aqlli Tizim</p>
+                <h3 class="text-3x mb-4">Shaxobchalardagi tartibsiz tirbandliklar</h3>
+                <p class="text-xl opacity-70 leading-relaxed italic">
+                    <strong class="text-white">Yechim:</strong> AI (Sun'iy intellekt) tizimi real vaqt rejimida shaxobchalardagi navbatlarni tahlil qiladi va siz borishingizdan oldin eng maqbul yo'nalishni tavsiya qilib, yo'ldagi vaqtingizni qisqartiradi.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 max-w-7xl mx-auto bg-gradient-to-b from-transparent via-[#FF4D00]/5 to-transparent rounded-[60px]">
+        <h2 class="text-4xl font-unbound font-black mb-16 text-center uppercase italic">Asosiy <span class="text-[#FF4D00]">Afzalliklar</span></h2>
+        
+        <div class="feature-grid">
+            <div class="glass-card flex flex-col items-start gap-6">
+                <div class="w-16 h-16 bg-blue-600 rounded-2xl flex items-center justify-center text-3xl shadow-lg"><i class="fas fa-brain"></i></div>
+                <h4 class="text-2xl font-black uppercase">Bashoratchi AI</h4>
+                <p class="text-base opacity-50">Navbatlarni 95% aniqlikda tahlil qiluvchi aqlli tizim.</p>
+            </div>
+
+            <div class="glass-card flex flex-col items-start gap-6">
+                <div class="w-16 h-16 bg-[#FF4D00] rounded-2xl flex items-center justify-center text-3xl shadow-lg"><i class="fas fa-bolt"></i></div>
+                <h4 class="text-2xl font-black uppercase">2s To'lov</h4>
+                <p class="text-base opacity-50">Skanerlash orqali eng tezkor raqamli to'lov tizimi.</p>
+            </div>
+
+            <div class="glass-card flex flex-col items-start gap-6">
+                <div class="w-16 h-16 bg-red-600 rounded-2xl flex items-center justify-center text-3xl shadow-lg animate-pulse"><i class="fas fa-ambulance"></i></div>
+                <h4 class="text-2xl font-black uppercase">SOS Xizmati</h4>
+                <p class="text-base opacity-50">Yo'lda yoqilg'i tugashi yoki buzilishda 24/7 yordam.</p>
+            </div>
+
+            <div class="glass-card flex flex-col items-start gap-6">
+                <div class="w-16 h-16 bg-green-600 rounded-2xl flex items-center justify-center text-3xl shadow-lg"><i class="fas fa-check-circle"></i></div>
+                <h4 class="text-2xl font-black uppercase">Sifat Nazorati</h4>
+                <p class="text-base opacity-50">Faqat tekshirilgan va yuqori sifatli yoqilg'i nuqtalari.</p>
+            </div>
+
+            <div class="glass-card flex flex-col items-start gap-6">
+                <div class="w-16 h-16 bg-purple-600 rounded-2xl flex items-center justify-center text-3xl shadow-lg"><i class="fas fa-map-marked-alt"></i></div>
+                <h4 class="text-2xl font-black uppercase">Smart Xarita</h4>
+                <p class="text-base opacity-50">Shaxobchalarning jonli holati va qulayliklari.</p>
+            </div>
+
+            <div class="glass-card flex flex-col items-start gap-6">
+                <div class="w-16 h-16 bg-teal-500 rounded-2xl flex items-center justify-center text-3xl shadow-lg"><i class="fas fa-leaf"></i></div>
+                <h4 class="text-2xl font-black uppercase">Ekologiya</h4>
+                <p class="text-base opacity-50">Tirbandlikni kamaytirish orqali tabiatni asraymiz.</p>
+            </div>
+        </div>
+    </section>
+
+<footer class="py-32 text-center border-t border-white/5 mt-20">
+        <div class="font-unbound text-4xl font-black italic opacity-10 mb-8 tracking-tighter">ZAPRAVKA GO</div>
+        <p class="text-lg font-bold tracking-[10px] uppercase opacity-40">FARHOD BALTAYEV &copy; 2026</p>
+    </footer>
+
+</body>
+</html>
